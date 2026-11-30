@@ -1,4 +1,8 @@
 # Task 1 — Keep only order_id and amount for all orders.
+# Expected output:
+# [{'order_id': '101', 'amount': 10},
+#  {'order_id': '102', 'amount': 20},
+#  {'order_id': '103', 'amount': 15}]
 
 orders = [
     {"order_id": "101", "amount": 10, "status": "paid"},
@@ -16,8 +20,10 @@ for i in orders:
 
 print(new_list)
 
-
 # Task 2 — Keep only paid orders, selecting order_id and amount.
+# Expected output:
+# [{'order_id': '101', 'amount': 10},
+#  {'order_id': '103', 'amount': 15}]
 
 paid_orders = []
 
@@ -33,7 +39,11 @@ print(paid_orders)
         
  
 # Task 3 — Convert amounts to cents and rename the field to amount_cents.
- 
+# Expected output:
+# [{'order_id': '101', 'amount_cents': 1000},
+#  {'order_id': '102', 'amount_cents': 2000},
+#  {'order_id': '103', 'amount_cents': 1500}]
+
 orders_in_cents = []
 
 for k in orders:
